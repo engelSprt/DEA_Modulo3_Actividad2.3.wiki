@@ -1,16 +1,30 @@
-# Objetivo:
+# Objetivo
+
+Usando un servicio de computo en la nube, con sistema operativo linux, ejecutar las actividades 1.1, 1.2, 2.1 y 2.2, y comparar sus tiempos de ejecución con los del equipo de computo físico. 
 
 
 # Actividad 1.1
 
+Determinar el speedup para el programa del cálculo de pi con 10, 100 y 1000 threads.
+
+
+![image](https://user-images.githubusercontent.com/100887194/203196232-11e916ce-ead2-4085-8858-c78fbc9b0e58.png)
+
+
+
 
 # Actividad 1.2
 
+Usando paralelización a nivel de tareas en C, determine el número óptimo de puntos a calcular para la solución numérica de una ecuación diferencial de primer orden en un rango determinado.
 
 # Actividad 2.1
 
+Desarrollar un programa en C usando OpenMP que realice el efecto espejo con 20 diferentes imagenes de más de 2000 pixeles por lado.
+
 
 # Actividad 2.2
+
+Usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado) realizar el efecto de desenfoque y rotación de la imagen.
 
 
 # Conclusiones:
