@@ -17,6 +17,9 @@ Determinar el speedup para el programa del cálculo de pi con 10, 100 y 1000 thr
 
 Usando paralelización a nivel de tareas en C, determine el número óptimo de puntos a calcular para la solución numérica de una ecuación diferencial de primer orden en un rango determinado.
 
+![image](https://user-images.githubusercontent.com/100887194/203651314-6467cb90-57c7-4104-b2d2-04436d88ddf1.png)
+
+
 ## Actividad 2.1
 
 Desarrollar un programa en C usando OpenMP que realice el efecto espejo con 20 diferentes imagenes de más de 2000 pixeles por lado.
