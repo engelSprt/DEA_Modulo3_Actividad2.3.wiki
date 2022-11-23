@@ -34,4 +34,7 @@ Usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado)
 
 ![image](https://user-images.githubusercontent.com/100887194/203213854-7ad62db8-d281-4d5a-8f3d-35e7240f24cd.png)
 
-## Conclusiones:
+## Conclusiones
+
+Como se observar, en la primera actividad, Windows tuvo el tiempo mas optimo, aunque cabe destacar que no hay una gran diferencia en tiempo respecto a Linux, sin embargo en las demás actividades Linux tuvo mejores resultados y con una diferencia de tiempo bastante significativa, esto puede ser debido a que en la primera actividad el numero de Tareas no eran los mas óptimos para Linux, sin embargo en las demás actividades que se tomo en promedio 200 Threads si lo era. 
+Como conclusión, podemos decir que el computo en la nube es muy eficiente debido a que no se tiene una interfaz grafica y por lo tanto no se desperdician los recursos en aplicaciones en segundo plano, además de que al tratarse de un sistema Linux hace mejor administración de dicho recursos. 
