@@ -5,7 +5,7 @@ Usando un servicio de computo en la nube, con sistema operativo linux, ejecutar 
 
 ## Actividad 1.1
 
-Determinar el speedup para el programa del cálculo de pi con 10, 100 y 1000 threads.
+Objetico de la actividad: Determinar el speedup para el programa del cálculo de pi con 10, 100 y 1000 threads.
 
 
 ![image](https://user-images.githubusercontent.com/100887194/203196232-11e916ce-ead2-4085-8858-c78fbc9b0e58.png)
@@ -15,14 +15,14 @@ Determinar el speedup para el programa del cálculo de pi con 10, 100 y 1000 thr
 
 ## Actividad 1.2
 
-Usando paralelización a nivel de tareas en C, determine el número óptimo de puntos a calcular para la solución numérica de una ecuación diferencial de primer orden en un rango determinado.
+Objetico de la actividad: Usando paralelización a nivel de tareas en C, determine el número óptimo de puntos a calcular para la solución numérica de una ecuación diferencial de primer orden en un rango determinado.
 
 ![image](https://user-images.githubusercontent.com/100887194/203651314-6467cb90-57c7-4104-b2d2-04436d88ddf1.png)
 
 
 ## Actividad 2.1
 
-Desarrollar un programa en C usando OpenMP que realice el efecto espejo con 20 diferentes imagenes de más de 2000 pixeles por lado.
+Objetico de la actividad: Desarrollar un programa en C usando OpenMP que realice el efecto espejo con 20 diferentes imagenes de más de 2000 pixeles por lado.
 
 ![image](https://user-images.githubusercontent.com/100887194/203204609-c039b05c-e418-4361-803c-a4c8d43cf2ce.png)
 
@@ -30,7 +30,7 @@ Desarrollar un programa en C usando OpenMP que realice el efecto espejo con 20 d
 
 ## Actividad 2.2
 
-Usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado) realizar el efecto de desenfoque y rotación de la imagen.
+Objetico de la actividad: Usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado) realizar el efecto de desenfoque y rotación de la imagen.
 
 ![image](https://user-images.githubusercontent.com/100887194/203213854-7ad62db8-d281-4d5a-8f3d-35e7240f24cd.png)
 
